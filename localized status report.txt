@@ -1,0 +1,39 @@
+Failed - 33/34 - ❌
+
+Successful downloads (33):
+- 1bX5QH6.jpg | https://i.imgur.com/1bX5QH6.jpg
+- 3_U8pW9zsGI.html | https://www.youtube.com/embed/3_U8pW9zsGI?start=178&autoplay=1&rel=0
+- 8X9QzqS.jpg | https://i.imgur.com/8X9QzqS.jpg
+- asset.bin | https://cdn.tailwindcss.com
+- asset.html | https://example.com
+- asset_2.html | http://www.msn.com
+- asset_3.html | https://www.microsoft.com
+- asset_4.html | https://www.wikipedia.org
+- babel.min.js | https://cdnjs.cloudflare.com/ajax/libs/babel-standalone/7.23.5/babel.min.js
+- babel.min_2.js | https://unpkg.com/@babel/standalone/babel.min.js
+- css2.css | https://fonts.googleapis.com/css2?family=Tahoma:wght@400;700&display=swap
+- dQw4w9WgXcQ.html | https://www.youtube.com/embed/dQw4w9WgXcQ?autoplay=1&mute=1
+- file.png | https://img.icons8.com/color/96/file.png
+- folder-invoices.png | https://img.icons8.com/color/96/folder-invoices.png
+- font.bin | https://fonts.gstatic.com/l/font?kit=HTxtL2QoJDuBh5R8Fw&skey=9d22fae1754942f6&v=v18
+- font_2.bin | https://fonts.gstatic.com/l/font?kit=HTxuL2QoJDuBh5REq-XFjA&skey=325a0ea84e3a99&v=v18
+- framer-motion.js | https://unpkg.com/framer-motion@10.16.4/dist/framer-motion.js
+- image.png | https://img.icons8.com/color/96/image.png
+- jNQXAC9IVRw.html | https://www.youtube.com/embed/jNQXAC9IVRw?autoplay=1&mute=1
+- photo-1470770841072-f978cf4d019e.jpg | https://images.unsplash.com/photo-1470770841072-f978cf4d019e?w=200
+- photo-1506744038136-46273834b3fb.jpg | https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=200
+- photo-1542751371-adc38448a05e.jpg | https://images.unsplash.com/photo-1542751371-adc38448a05e?q=80&w=2670&auto=format&fit=crop
+- photo-1550751827-4bd374c3f58b.jpg | https://images.unsplash.com/photo-1550751827-4bd374c3f58b?w=200
+- photo-1550751827-4bd374c3f58b_2.jpg | https://images.unsplash.com/photo-1550751827-4bd374c3f58b?w=1920
+- react-dom.development.js | https://unpkg.com/react-dom@18/umd/react-dom.development.js
+- react-dom.production.min.js | https://cdnjs.cloudflare.com/ajax/libs/react-dom/18.2.0/umd/react-dom.production.min.js
+- react.development.js | https://unpkg.com/react@18/umd/react.development.js
+- react.production.min.js | https://cdnjs.cloudflare.com/ajax/libs/react/18.2.0/umd/react.production.min.js
+- svg.html | http://www.w3.org/2000/svg
+- txt.png | https://img.icons8.com/color/96/txt.png
+- windows-11.png | https://img.icons8.com/fluency/48/windows-11.png
+- windows-logo.png | https://img.icons8.com/color/48/windows-logo.png
+- windows7.html | http://www.microsoft.com/windows7
+
+Failed downloads (1):
+- ${a.i}.png | https://img.icons8.com/color/96/${a.i}.png
